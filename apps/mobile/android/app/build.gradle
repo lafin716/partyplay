@@ -1,0 +1,53 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "app.partyplay.partyplay"
+    compileSdk = 36
+    ndkVersion = "27.2.12479018"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+        // play-services-nearby 19.5.1 ships protobuf Kotlin metadata compiled with Kotlin 2.4,
+        // while this project pins Kotlin 2.1.0 (see settings.gradle). PartyPlay does not use
+        // those classes; the flag avoids a Kotlin plugin bump. Remove when Kotlin is upgraded.
+        freeCompilerArgs += ["-Xskip-metadata-version-check"]
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId = "app.partyplay.partyplay"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = 24
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            // TODO: Add your own signing config for the release build.
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+dependencies {
+    // Google Nearby Connections (P2P_STAR) used by NearbyBridge.kt.
+    implementation "com.google.android.gms:play-services-nearby:19.5.1"
+}
+
+flutter {
+    source = "../.."
+}

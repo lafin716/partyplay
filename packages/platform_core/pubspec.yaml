@@ -1,0 +1,22 @@
+name: platform_core
+description: Host-authoritative room layer (RoomHost / RoomClient, seating, heartbeat, reconnect) for PartyPlay.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  crypto: ^3.0.3
+  protocol:
+    path: ../protocol
+  transport_core:
+    path: ../transport_core
+  game_core:
+    path: ../game_core
+
+dev_dependencies:
+  transport_nearby:
+    path: ../transport_nearby
+  lints: ^5.0.0
+  test: ^1.24.0

@@ -1,0 +1,336 @@
+{
+  "@@locale": "ko",
+  "appTagline": "모두 함께, 한 자리에서",
+  "createRoom": "방 만들기",
+  "joinRoom": "QR로 참가하기",
+  "settings": "설정",
+  "nickname": "닉네임",
+  "ready": "준비 완료",
+  "notReady": "준비 취소",
+  "startGame": "게임 시작",
+  "leaveRoom": "방 나가기",
+  "connectionReconnecting": "다시 연결하는 중…",
+  "connectionDisconnected": "연결이 끊어졌어요",
+  "commonCancel": "취소",
+  "commonConfirm": "확인",
+  "commonClose": "닫기",
+  "commonRetry": "다시 시도",
+  "commonBack": "뒤로",
+  "commonSave": "저장",
+  "commonYes": "네",
+  "commonNo": "아니요",
+  "splashLoading": "준비하는 중…",
+  "homeProfileEdit": "프로필 바꾸기",
+  "homeNetworkHint": "가까이 모이면 블루투스·Nearby로 바로 연결돼요. 안 되면 같은 Wi-Fi나 핫스팟을 써 주세요. 인터넷은 없어도 돼요.",
+  "resumeTitle": "하던 방으로 돌아갈까요?",
+  "resumeBody": "참가 중이던 방이 있어요. 다시 들어가면 내 자리와 카드를 그대로 이어받아요.",
+  "resumeAction": "다시 들어가기",
+  "resumeDiscard": "새로 시작",
+  "resumeInProgress": "하던 방에 다시 연결하는 중…",
+  "profileTitle": "나를 소개해요",
+  "profileNicknameHint": "1~12자",
+  "profileNicknameInvalid": "닉네임은 1~12자로 입력해 주세요",
+  "profileAvatar": "캐릭터 고르기",
+  "profilePreview": "이렇게 보여요",
+  "createTitle": "방 만들기",
+  "createMaxPlayers": "최대 인원",
+  "playerCount": "{count}명",
+  "@playerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createAction": "방 열기",
+  "createInProgress": "방을 여는 중…",
+  "scanTitle": "QR 스캔",
+  "scanHint": "방장 화면의 QR 코드를 비춰 주세요",
+  "scanJoining": "참가하는 중…",
+  "scanCameraDenied": "QR을 읽으려면 카메라 권한이 필요해요",
+  "scanCameraUnavailable": "카메라를 쓸 수 없어요. 코드를 직접 입력해 주세요.",
+  "scanManualEntry": "코드 직접 입력",
+  "scanManualHint": "QR 아래에 보이는 코드를 붙여 넣어 주세요",
+  "scanJoinAction": "참가하기",
+  "lobbyTitle": "대기실",
+  "lobbyInviteTitle": "QR로 초대하기",
+  "lobbyInviteHint": "가까이 있는 친구가 앱에서 이 QR을 스캔하면 들어와요",
+  "lobbyInviteRotate": "새 QR 만들기",
+  "lobbyInviteShowCode": "코드 보기",
+  "lobbyPlayers": "참가자",
+  "lobbyPlayerCount": "{count}/{max}명",
+  "@lobbyPlayerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeHost": "방장",
+  "badgeYou": "나",
+  "badgeReady": "준비",
+  "badgeWaiting": "대기",
+  "badgeOffline": "연결 끊김",
+  "badgeSeat": "{seat}번",
+  "@badgeSeat": {
+    "placeholders": {
+      "seat": {
+        "type": "int"
+      }
+    }
+  },
+  "lobbyKick": "내보내기",
+  "lobbyKickConfirm": "{name}님을 내보낼까요?",
+  "@lobbyKickConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "lobbyStepSeats": "자리 정하기",
+  "lobbyStepGame": "게임 고르기",
+  "lobbyStepReady": "준비하기",
+  "lobbySeatsDone": "자리 확정됨",
+  "lobbySeatsTodo": "아직 안 정했어요",
+  "lobbyGameNone": "아직 안 골랐어요",
+  "lobbyWaitingHost": "방장이 준비하는 중이에요. 잠시만 기다려 주세요!",
+  "lobbyLeaveConfirm": "방에서 나갈까요?",
+  "lobbyCloseConfirm": "방을 닫으면 모두 나가게 돼요. 방을 닫을까요?",
+  "lobbyCloseRoom": "방 닫기",
+  "lobbyNeedTwo": "친구가 한 명 이상 들어와야 해요",
+  "seatsTitle": "자리 정하기",
+  "seatsGuide": "방장부터 시작해서 왼쪽 방향으로 한 명씩 버튼을 눌러 주세요",
+  "seatsTap": "여기 앉았어요!",
+  "seatsMine": "{seat}번 자리",
+  "@seatsMine": {
+    "placeholders": {
+      "seat": {
+        "type": "int"
+      }
+    }
+  },
+  "seatsProgress": "{count}/{total}명 등록",
+  "@seatsProgress": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "seatsLeft": "왼쪽: {name}",
+  "@seatsLeft": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "seatsRight": "오른쪽: {name}",
+  "@seatsRight": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "seatsUndo": "마지막 취소",
+  "seatsReset": "처음부터",
+  "seatsConfirm": "이 순서로 확정",
+  "seatsStart": "자리 정하기 시작",
+  "seatsWaitingStart": "방장이 자리 정하기를 시작하면 큰 버튼이 나타나요",
+  "seatsWaitingConfirm": "방장이 순서를 확정하기를 기다리는 중",
+  "seatsMoveUp": "앞으로",
+  "seatsMoveDown": "뒤로",
+  "seatsConfirmed": "자리가 확정됐어요",
+  "seatsEdit": "순서 바꾸기",
+  "gameSelectTitle": "게임 고르기",
+  "gamePlayersRange": "{min}~{max}명",
+  "@gamePlayersRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "gameDuration": "약 {minutes}분",
+  "@gameDuration": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "gameRulesAction": "규칙 보기",
+  "gameSelectAction": "이 게임으로",
+  "gameSelected": "선택됨",
+  "gameUnplayable": "지금 인원({count}명)으로는 할 수 없어요",
+  "@gameUnplayable": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rulesTitle": "게임 규칙",
+  "gameJokerName": "조커 돌리기",
+  "gameJokerDescription": "왼쪽 사람의 카드를 한 장씩 뽑아 짝을 버려요. 마지막에 조커를 든 사람이 져요!",
+  "gameJokerRules": "1. 카드 52장과 조커 1장을 섞어서 모두에게 나눠요.\n2. 같은 숫자 두 장은 짝이 되어 바로 버려져요.\n3. 내 차례가 되면 왼쪽 사람의 카드 중 한 장을 골라 가져와요. 상대 카드의 숫자와 무늬는 보이지 않아요.\n4. 가져온 카드로 짝이 생기면 자동으로 버려져요.\n5. 카드를 모두 버린 사람은 끝! 순위가 기록되고 다음부터는 건너뛰어요.\n6. 마지막까지 조커를 들고 있는 사람이 져요.\n\n팁: 내 차례가 아닐 때 손패를 섞으면 상대가 조커 위치를 기억하기 어려워요.",
+  "gameCountdownName": "카운트다운",
+  "gameCountdownDescription": "차례대로 숫자를 줄여요. 0을 만드는 사람이 이겨요. (테스트용 게임)",
+  "gameCountdownRules": "1. 시작 숫자가 정해져요.\n2. 내 차례에 1~3을 골라 숫자에서 빼요.\n3. 정확히 0을 만드는 사람이 이겨요.",
+  "readyTitle": "게임 준비",
+  "readyPrompt": "준비되면 버튼을 눌러 주세요",
+  "readyAllSet": "모두 준비 완료! 시작해요",
+  "readyWaitingFor": "{count}명 기다리는 중",
+  "@readyWaitingFor": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gamePausedTitle": "잠깐 멈췄어요",
+  "gamePausedWaiting": "{names}님이 돌아오기를 기다리는 중",
+  "@gamePausedWaiting": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "gamePausedDeadline": "{seconds}초 안에 돌아오지 않으면 대기실로 돌아가요",
+  "@gamePausedDeadline": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "gamePausedHost": "방장이 잠시 자리를 비웠어요",
+  "gameAbort": "게임 그만하기",
+  "gameAbortConfirm": "게임을 끝내고 대기실로 돌아갈까요? 모두의 게임이 끝나요.",
+  "gameMenu": "메뉴",
+  "gameYourTurn": "내 차례예요!",
+  "gameTurnOf": "{name}님 차례",
+  "@gameTurnOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "gameWaitTurn": "내 차례를 기다려요",
+  "gameCountdownTake": "숫자를 얼마나 뺄까요?",
+  "gameLoading": "게임을 불러오는 중…",
+  "resultTitle": "게임 결과",
+  "resultLoser": "{name}님이 조커를 가졌어요!",
+  "@resultLoser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "resultWinner": "{name}님 승리!",
+  "@resultWinner": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "resultRank": "{rank}등",
+  "@resultRank": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "resultPlayAgain": "한 판 더",
+  "resultChangeGame": "다른 게임 고르기",
+  "resultWaitingHost": "방장이 다음 게임을 고르는 중이에요",
+  "resultAborted": "게임이 중간에 끝났어요",
+  "endedTitle": "방이 끝났어요",
+  "endReasonLeft": "방에서 나왔어요",
+  "endReasonClosedByHost": "방장이 방을 닫았어요",
+  "endReasonKicked": "방장이 나를 방에서 내보냈어요",
+  "endReasonHostLost": "방장과 연결이 끊어졌어요. 방장 휴대폰이 꺼졌거나 다른 네트워크에 있을 수 있어요.",
+  "endReasonExpired": "다시 연결할 수 있는 시간이 지났어요",
+  "goHome": "처음으로",
+  "reconnectTitle": "다시 연결하는 중",
+  "reconnectBody": "방장 가까이 있는지, 블루투스가 켜져 있는지 확인해 주세요. 연결되면 바로 이어서 할 수 있어요.",
+  "reconnectGiveUp": "그만 기다리고 나가기",
+  "failedTitle": "연결하지 못했어요",
+  "diagTitle": "연결이 안 되나요?",
+  "diagSameWifi": "Nearby가 안 되면 Wi-Fi로 연결해요. 방장과 같은 Wi-Fi(또는 방장 핫스팟)에 연결돼 있나요?",
+  "diagNearby": "블루투스와 근처 기기 권한이 켜져 있나요? 방장 가까이(몇 미터 안)에 있어야 해요.",
+  "diagIsolation": "공용·회사 Wi-Fi는 기기끼리 연결을 막기도 해요(클라이언트 격리). 그럴 땐 한 사람의 핫스팟을 써 보세요.",
+  "diagLocalNetwork": "iPhone이라면 설정 › 개인정보 보호 › 로컬 네트워크에서 PartyPlay를 켜 주세요.",
+  "diagVpn": "VPN이 켜져 있다면 끄고 다시 시도해 주세요.",
+  "settingsTitle": "설정",
+  "settingsProfile": "프로필",
+  "settingsSound": "효과음",
+  "settingsHaptics": "진동",
+  "settingsLanguage": "언어",
+  "languageSystem": "기기 설정 따르기",
+  "languageKo": "한국어",
+  "languageEn": "English",
+  "languageVi": "Tiếng Việt",
+  "settingsAbout": "정보",
+  "settingsVersion": "버전 {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsOffline": "PartyPlay는 인터넷 없이 같은 네트워크에서만 동작해요. 계정·서버가 없고 게임 기록은 기기에 남지 않아요.",
+  "errorMalformedMessage": "알 수 없는 데이터를 받았어요",
+  "errorMessageTooLarge": "데이터가 너무 커요",
+  "errorUnknownMessageType": "지원하지 않는 요청이에요",
+  "errorProtocolVersionMismatch": "앱 버전이 달라요. 모두 같은 버전으로 업데이트해 주세요.",
+  "errorRateLimited": "너무 빨라요! 잠시 후 다시 시도해 주세요.",
+  "errorNotAuthenticated": "방에 참가한 상태가 아니에요",
+  "errorNotAllowed": "지금은 할 수 없는 동작이에요",
+  "errorInvalidJoinToken": "QR이 만료됐거나 바뀌었어요. 방장에게 새 QR을 받아 주세요.",
+  "errorJoinTokenExpired": "QR이 만료됐어요. 방장에게 새 QR을 받아 주세요.",
+  "errorRoomFull": "방이 가득 찼어요",
+  "errorRoomNotJoinable": "게임이 진행 중이라 지금은 들어갈 수 없어요",
+  "errorRoomClosed": "방이 이미 닫혔어요",
+  "errorInvalidProfile": "닉네임을 확인해 주세요",
+  "errorInvalidReconnectToken": "이전 자리 정보가 맞지 않아요. QR로 다시 참가해 주세요.",
+  "errorUnknownPlayer": "방에서 내 자리를 찾을 수 없어요",
+  "errorSessionMismatch": "다른 게임 정보예요. 화면을 새로 고칠게요.",
+  "errorReconnectWindowExpired": "다시 들어올 수 있는 시간이 지났어요",
+  "errorInvalidState": "지금은 할 수 없어요",
+  "errorAlreadySeated": "이미 자리를 등록했어요",
+  "errorSeatingNotActive": "자리 정하기가 진행 중이 아니에요",
+  "errorInvalidSeatOrder": "자리 순서가 올바르지 않아요",
+  "errorUnknownGame": "이 기기에 없는 게임이에요",
+  "errorPlayerCountUnsupported": "지금 인원으로는 할 수 없는 게임이에요",
+  "errorPlayersNotReady": "아직 준비하지 않은 사람이 있어요",
+  "errorGamePaused": "게임이 잠시 멈춰 있어요",
+  "errorNotYourTurn": "아직 내 차례가 아니에요",
+  "errorStaleTurn": "이미 지나간 차례예요",
+  "errorInvalidCommand": "할 수 없는 동작이에요",
+  "errorInputLocked": "카드가 움직이는 중이에요. 잠깐만요!",
+  "errorDuplicateCommand": "이미 처리된 요청이에요",
+  "errorConnectionTimeout": "연결 시간이 초과됐어요",
+  "errorHostUnreachable": "방장 휴대폰에 연결할 수 없어요",
+  "errorNetworkPermissionDenied": "로컬 네트워크 권한이 필요해요",
+  "errorCertificateMismatch": "보안 확인에 실패했어요. QR을 다시 스캔해 주세요.",
+  "errorInvalidInvite": "PartyPlay QR 코드가 아니에요",
+  "errorInternal": "문제가 생겼어요. 다시 시도해 주세요."
+}

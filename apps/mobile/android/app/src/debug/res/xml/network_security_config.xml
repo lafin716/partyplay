@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: allow plaintext ws:// on the LAN for development.
+     Release builds use wss:// with a pinned ephemeral certificate (ADR-0004). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

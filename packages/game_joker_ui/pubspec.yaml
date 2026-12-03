@@ -1,0 +1,21 @@
+name: game_joker_ui
+description: "Joker (Old Maid) table widgets and card animations for PartyPlay. Renders host data only; no networking and no game rules."
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ui_kit:
+    path: ../ui_kit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:

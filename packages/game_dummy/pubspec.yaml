@@ -1,0 +1,15 @@
+name: game_dummy
+description: Countdown ("숫자 피하기") test game proving game module extensibility. Pure Dart.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  game_core:
+    path: ../game_core
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0

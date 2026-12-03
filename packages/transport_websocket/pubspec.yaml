@@ -1,0 +1,19 @@
+name: transport_websocket
+description: LAN WebSocket (ws/wss) implementation of the PartyPlay transport contracts.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  transport_core:
+    path: ../transport_core
+  # Ephemeral self-signed certificate generation (MIT). See README.
+  basic_utils: ^5.8.2
+  # SHA-256 for certificate fingerprints (BSD-3-Clause, dart-lang).
+  crypto: ^3.0.3
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0

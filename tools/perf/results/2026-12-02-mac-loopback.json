@@ -1,0 +1,515 @@
+{
+  "schema": "partyplay.perf/1",
+  "startedAt": "2026-12-02T14:57:31.289670Z",
+  "wallClockMs": 859399,
+  "environment": {
+    "os": "macos",
+    "osVersion": "Version 26.1 (Build 25B78)",
+    "dart": "3.6.0",
+    "cpus": 10,
+    "network": "localhost loopback (127.0.0.1) only; NOT LAN or device numbers"
+  },
+  "config": {
+    "scenarios": [
+      "command",
+      "join",
+      "memory",
+      "resync"
+    ],
+    "transports": [
+      "ws",
+      "wss"
+    ],
+    "joinRuns": 20,
+    "joinSeats": 8,
+    "commandPlayers": [
+      2,
+      4,
+      8
+    ],
+    "commandGamesPerPlayerCount": 2,
+    "resyncPlayers": 4,
+    "resyncGame": "joker",
+    "resyncKills": 10,
+    "resyncGapMoves": 3,
+    "memoryGames": 200,
+    "memoryGame": "countdown",
+    "memoryPlayers": 4,
+    "timings": "production (RoomTimings() defaults)",
+    "seed": 20261202
+  },
+  "scenarios": {
+    "ws": {
+      "join": {
+        "definition": "Stopwatch around RoomClient join (connect start -> JOIN_ACCEPTED handled; snapshot included). Guest seats only; host seat reported separately.",
+        "runs": 20,
+        "seatsPerRoom": 8,
+        "guestJoinMs": {
+          "count": 140,
+          "p50": 3.43,
+          "p95": 4.93,
+          "max": 13.75
+        },
+        "hostLoopbackJoinMs": {
+          "count": 20,
+          "p50": 1.9,
+          "p95": 3.71,
+          "max": 73.42
+        },
+        "failures": []
+      },
+      "command": {
+        "definition": "GAME_COMMAND sent -> COMMAND_ACK received (accepted or duplicate), recorded by BotPlayer only on success. DRAW_CARD is the target metric.",
+        "drawCardPooledMs": {
+          "count": 263,
+          "p50": 16.16,
+          "p95": 27.11,
+          "max": 42.12
+        },
+        "byPlayerCount": {
+          "2": {
+            "players": 2,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 9,
+              "p50": 3.23,
+              "p95": 17.02,
+              "max": 17.02
+            },
+            "allGameCommandsMs": {
+              "count": 9,
+              "p50": 3.23,
+              "p95": 17.02,
+              "max": 17.02
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 9,
+                "p50": 3.23,
+                "p95": 17.02,
+                "max": 17.02
+              }
+            },
+            "movesAccepted": 9,
+            "expectedErrors": {
+              "INPUT_LOCKED": 35
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 4
+            },
+            "unexpectedErrors": [],
+            "handChecks": 40,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          },
+          "4": {
+            "players": 4,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 46,
+              "p50": 6.74,
+              "p95": 22.62,
+              "max": 27.11
+            },
+            "allGameCommandsMs": {
+              "count": 46,
+              "p50": 6.74,
+              "p95": 22.62,
+              "max": 27.11
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 46,
+                "p50": 6.74,
+                "p95": 22.62,
+                "max": 27.11
+              }
+            },
+            "movesAccepted": 46,
+            "expectedErrors": {
+              "INPUT_LOCKED": 233
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 8
+            },
+            "unexpectedErrors": [],
+            "handChecks": 389,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          },
+          "8": {
+            "players": 8,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 208,
+              "p50": 18.0,
+              "p95": 28.14,
+              "max": 42.12
+            },
+            "allGameCommandsMs": {
+              "count": 208,
+              "p50": 18.0,
+              "p95": 28.14,
+              "max": 42.12
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 208,
+                "p50": 18.0,
+                "p95": 28.14,
+                "max": 42.12
+              }
+            },
+            "movesAccepted": 208,
+            "expectedErrors": {
+              "INPUT_LOCKED": 1055,
+              "GAME_PAUSED": 1
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 16
+            },
+            "unexpectedErrors": [],
+            "handChecks": 3969,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          }
+        }
+      },
+      "resync": {
+        "definition": "BotPlayer.dropLink() (client socket closed) -> RoomClient state shows reconnecting, then connected with a room snapshot applied (RECONNECT_ACCEPTED). Includes client backoff.",
+        "game": "joker",
+        "players": 4,
+        "killsRequested": 10,
+        "killsMeasured": 10,
+        "gamesPlayed": 1,
+        "snapshotMatches": 1,
+        "snapshotMismatches": [],
+        "unexpectedErrors": [],
+        "expectedErrors": {
+          "INPUT_LOCKED": 170,
+          "GAME_PAUSED": 7,
+          "notConnected(own drop)": 3
+        },
+        "resyncMs": {
+          "count": 10,
+          "p50": 956.6,
+          "p95": 969.57,
+          "max": 969.57
+        },
+        "samplesMs": [
+          933.49,
+          954.7,
+          956.6,
+          962.35,
+          960.04,
+          954.11,
+          969.57,
+          957.05,
+          954.57,
+          963.2
+        ],
+        "failures": []
+      },
+      "memory": {
+        "definition": "ProcessInfo.currentRss sampled after setup and after each consecutive game in one room. Host and in-process bot clients share this process.",
+        "game": "countdown",
+        "players": 4,
+        "gamesCompleted": 200,
+        "samples": 201,
+        "rssStartKiB": 80928.0,
+        "rssEndKiB": 65536.0,
+        "rssMinKiB": 61760.0,
+        "rssMaxKiB": 80928.0,
+        "slopeKiBPerGame": -59.849,
+        "slopeFittedOverRunKiB": -11969.9,
+        "firstQuarterMedianKiB": 75776.0,
+        "lastQuarterMedianKiB": 64208.0,
+        "growthPct": -15.27,
+        "snapshotMatches": 200,
+        "snapshotMismatches": [],
+        "unexpectedErrors": [],
+        "wallMs": 119084,
+        "failures": []
+      }
+    },
+    "wss": {
+      "join": {
+        "definition": "Stopwatch around RoomClient join (connect start -> JOIN_ACCEPTED handled; snapshot included). Guest seats only; host seat reported separately.",
+        "runs": 20,
+        "seatsPerRoom": 8,
+        "guestJoinMs": {
+          "count": 140,
+          "p50": 5.75,
+          "p95": 7.5,
+          "max": 8.46
+        },
+        "hostLoopbackJoinMs": {
+          "count": 20,
+          "p50": 5.58,
+          "p95": 6.66,
+          "max": 25.92
+        },
+        "failures": []
+      },
+      "command": {
+        "definition": "GAME_COMMAND sent -> COMMAND_ACK received (accepted or duplicate), recorded by BotPlayer only on success. DRAW_CARD is the target metric.",
+        "drawCardPooledMs": {
+          "count": 260,
+          "p50": 15.93,
+          "p95": 26.19,
+          "max": 31.06
+        },
+        "byPlayerCount": {
+          "2": {
+            "players": 2,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 20,
+              "p50": 3.24,
+              "p95": 11.76,
+              "max": 12.24
+            },
+            "allGameCommandsMs": {
+              "count": 20,
+              "p50": 3.24,
+              "p95": 11.76,
+              "max": 12.24
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 20,
+                "p50": 3.24,
+                "p95": 11.76,
+                "max": 12.24
+              }
+            },
+            "movesAccepted": 20,
+            "expectedErrors": {
+              "INPUT_LOCKED": 91
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 4
+            },
+            "unexpectedErrors": [],
+            "handChecks": 84,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          },
+          "4": {
+            "players": 4,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 62,
+              "p50": 8.07,
+              "p95": 19.82,
+              "max": 27.24
+            },
+            "allGameCommandsMs": {
+              "count": 62,
+              "p50": 8.07,
+              "p95": 19.82,
+              "max": 27.24
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 62,
+                "p50": 8.07,
+                "p95": 19.82,
+                "max": 27.24
+              }
+            },
+            "movesAccepted": 62,
+            "expectedErrors": {
+              "INPUT_LOCKED": 303
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 8
+            },
+            "unexpectedErrors": [],
+            "handChecks": 556,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          },
+          "8": {
+            "players": 8,
+            "gamesCompleted": 2,
+            "drawCardMs": {
+              "count": 178,
+              "p50": 19.02,
+              "p95": 26.69,
+              "max": 31.06
+            },
+            "allGameCommandsMs": {
+              "count": 178,
+              "p50": 19.02,
+              "p95": 26.69,
+              "max": 31.06
+            },
+            "byType": {
+              "DRAW_CARD": {
+                "count": 178,
+                "p50": 19.02,
+                "p95": 26.69,
+                "max": 31.06
+              }
+            },
+            "movesAccepted": 178,
+            "expectedErrors": {
+              "INPUT_LOCKED": 904
+            },
+            "knownGaps": {
+              "ACKNOWLEDGE_RESULT:INVALID_STATE": 16
+            },
+            "unexpectedErrors": [],
+            "handChecks": 3604,
+            "handViolations": [],
+            "snapshotMatches": 2,
+            "snapshotMismatches": [],
+            "failures": []
+          }
+        }
+      },
+      "resync": {
+        "definition": "BotPlayer.dropLink() (client socket closed) -> RoomClient state shows reconnecting, then connected with a room snapshot applied (RECONNECT_ACCEPTED). Includes client backoff.",
+        "game": "joker",
+        "players": 4,
+        "killsRequested": 10,
+        "killsMeasured": 10,
+        "gamesPlayed": 2,
+        "snapshotMatches": 2,
+        "snapshotMismatches": [],
+        "unexpectedErrors": [],
+        "expectedErrors": {
+          "INPUT_LOCKED": 199,
+          "GAME_PAUSED": 6,
+          "notConnected(own drop)": 4
+        },
+        "resyncMs": {
+          "count": 10,
+          "p50": 960.64,
+          "p95": 985.23,
+          "max": 985.23
+        },
+        "samplesMs": [
+          970.53,
+          985.23,
+          976.27,
+          970.82,
+          959.29,
+          958.45,
+          815.93,
+          953.39,
+          960.64,
+          969.81
+        ],
+        "failures": []
+      },
+      "memory": {
+        "definition": "ProcessInfo.currentRss sampled after setup and after each consecutive game in one room. Host and in-process bot clients share this process.",
+        "game": "countdown",
+        "players": 4,
+        "gamesCompleted": 200,
+        "samples": 201,
+        "rssStartKiB": 92624.0,
+        "rssEndKiB": 66976.0,
+        "rssMinKiB": 60640.0,
+        "rssMaxKiB": 96848.0,
+        "slopeKiBPerGame": -154.581,
+        "slopeFittedOverRunKiB": -30916.2,
+        "firstQuarterMedianKiB": 92944.0,
+        "lastQuarterMedianKiB": 65344.0,
+        "growthPct": -29.7,
+        "snapshotMatches": 200,
+        "snapshotMismatches": [],
+        "unexpectedErrors": [],
+        "wallMs": 126797,
+        "failures": []
+      }
+    }
+  },
+  "targets": [
+    {
+      "id": "join.p95",
+      "description": "ws join latency p95 (connect -> JOIN_ACCEPTED, guest seats)",
+      "targetMs": 3000.0,
+      "measuredP95Ms": 4.925,
+      "samples": 140,
+      "pass": true,
+      "note": "localhost loopback on this Mac (ws); not a LAN or device number"
+    },
+    {
+      "id": "command.p95",
+      "description": "ws DRAW_CARD round trip p95 (all player counts pooled)",
+      "targetMs": 100.0,
+      "measuredP95Ms": 27.113,
+      "samples": 263,
+      "pass": true,
+      "note": "localhost loopback on this Mac (ws); not a LAN or device number"
+    },
+    {
+      "id": "resync.p95",
+      "description": "ws resync (socket drop -> snapshot applied) p95",
+      "targetMs": 2000.0,
+      "measuredP95Ms": 969.568,
+      "samples": 10,
+      "pass": true,
+      "note": "localhost loopback on this Mac (ws); not a LAN or device number"
+    },
+    {
+      "id": "memory.growth",
+      "description": "ws host RSS: last-quarter median vs first-quarter median growth",
+      "targetPct": 10.0,
+      "measuredPct": -15.27,
+      "pass": true,
+      "note": "Dart VM process RSS on loopback; includes in-process bot clients"
+    },
+    {
+      "id": "join.p95",
+      "description": "wss join latency p95 (connect -> JOIN_ACCEPTED, guest seats)",
+      "targetMs": 3000.0,
+      "measuredP95Ms": 7.496,
+      "samples": 140,
+      "pass": true,
+      "note": "localhost loopback on this Mac (wss); not a LAN or device number"
+    },
+    {
+      "id": "command.p95",
+      "description": "wss DRAW_CARD round trip p95 (all player counts pooled)",
+      "targetMs": 100.0,
+      "measuredP95Ms": 26.192,
+      "samples": 260,
+      "pass": true,
+      "note": "localhost loopback on this Mac (wss); not a LAN or device number"
+    },
+    {
+      "id": "resync.p95",
+      "description": "wss resync (socket drop -> snapshot applied) p95",
+      "targetMs": 2000.0,
+      "measuredP95Ms": 985.232,
+      "samples": 10,
+      "pass": true,
+      "note": "localhost loopback on this Mac (wss); not a LAN or device number"
+    },
+    {
+      "id": "memory.growth",
+      "description": "wss host RSS: last-quarter median vs first-quarter median growth",
+      "targetPct": 10.0,
+      "measuredPct": -29.7,
+      "pass": true,
+      "note": "Dart VM process RSS on loopback; includes in-process bot clients"
+    }
+  ],
+  "targetsMet": true,
+  "failures": [],
+  "passed": true
+}

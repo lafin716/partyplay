@@ -1,0 +1,21 @@
+name: perf_tool
+description: Headless perf measurement for PartyPlay over localhost ws/wss (join, command RTT, resync, memory).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  bot_cli:
+    path: ../bot
+  platform_core:
+    path: ../../packages/platform_core
+  protocol:
+    path: ../../packages/protocol
+  transport_core:
+    path: ../../packages/transport_core
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0

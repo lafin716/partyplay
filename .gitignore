@@ -1,0 +1,26 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+pubspec_overrides.yaml
+.flutter-plugins
+.flutter-plugins-dependencies
+coverage/
+*.iml
+.idea/
+.vscode/
+
+# OS / misc
+.DS_Store
+node_modules/
+__pycache__/
+*.log
+
+# Secrets
+.env*
+!.env.example
+*.pem
+*.p12
+*.keystore
+*.jks
+key.properties

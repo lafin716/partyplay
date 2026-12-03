@@ -1,0 +1,27 @@
+name: bot_cli
+description: Headless bot players and end-to-end simulation for PartyPlay (host, join, sim).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  protocol:
+    path: ../../packages/protocol
+  transport_core:
+    path: ../../packages/transport_core
+  transport_websocket:
+    path: ../../packages/transport_websocket
+  platform_core:
+    path: ../../packages/platform_core
+  game_core:
+    path: ../../packages/game_core
+  game_joker:
+    path: ../../packages/game_joker
+  game_dummy:
+    path: ../../packages/game_dummy
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0
