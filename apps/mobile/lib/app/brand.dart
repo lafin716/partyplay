@@ -7,7 +7,7 @@ class Brand {
   static const String tagline = '모두 함께, 한 자리에서';
 
   /// Shown in Settings. Keep in sync with pubspec.yaml `version`.
-  static const String version = '0.1.0';
+  static const String version = '0.1.1';
 
   /// URI scheme used in QR invites (must match packages/protocol QrInvite).
   static const String inviteScheme = 'partyplay';
